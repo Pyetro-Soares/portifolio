@@ -1,0 +1,307 @@
+@charset 'UTF-8';
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Special+Gothic+Expanded+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+  padding: 0px;
+  margin: 0px;
+  overflow-x: hidden;
+}
+:root {
+  --preto-absoluto: #000;
+  --preto: #3b3939;
+  --preto-claro: #5c5b5b;
+  --branco: #e9ecef;
+  --verde: #c6f432;
+}
+header {
+  height: 100vh;
+  background: #3b3939;
+  background: linear-gradient(
+    60deg,
+    rgba(59, 57, 57, 1) 0%,
+    rgba(27, 27, 27, 1) 80%,
+    rgba(198, 244, 50, 1) 100%
+  )
+}
+header>p{
+  margin-top: 6dvh;
+  font-family: 'inter';
+  font-size: 6dvw;
+  font-weight: 650;
+  letter-spacing: -3px;
+  color: var(--branco);
+}
+header>p>span{
+  font-family: 'Michroma';
+  font-weight: 600;
+  font-size: 5dvw;
+  color: var(--verde);
+}
+#grafico{
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 30dvw;
+  height: 20dvw;
+  background-image: url(src/src/grafico-subindo.svg);
+}
+header>img{
+  top: 0;
+  margin-top: 10dvh;
+  position: absolute;
+  height: 90dvh;
+  margin-right: 50px;
+  right: 0;
+}
+#link-inicial{
+  width: 260px;
+  margin-top: 30px;
+  margin-left: 30px;
+  background-color: var(--verde);
+  border-radius: 50vh;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: start;
+}
+#link-inicial>img{
+  width: 30px;
+  margin-right: 5px;
+}
+#link-inicial>a{
+  margin-left: 5px;
+  color: var(--preto-absoluto);
+  text-decoration: none;
+  font-size: 1.3rem;
+  padding: 5px;
+  font-family: 'jetbrains mono';
+}
+main{
+  padding-top: 40px;
+  background-color: var(--preto-absoluto);
+}
+#card-identificador{
+  width: calc(100dvw - 32dvw);
+}
+#identidade>#texto>h1{
+  padding-left: 30px;
+  font-family: 'Inter';
+  color: var(--branco);
+  margin-bottom: 25px;
+  font-size: 4rem;
+  text-decoration: underline;
+  text-decoration-color: var(--verde);
+}
+#identidade{
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-around;
+  align-items: start;
+}
+#identidade>img{
+  width: 30dvw;
+  top: 0;
+  float: right;
+}
+#projetos h1{
+  color: var(--branco);
+  text-decoration: underline var(--verde);
+  text-align: center;
+  font-family: 'Montserrat';
+  padding: 10px;
+  margin-top: 40px;
+  font-size: 4rem;
+}
+
+
+
+
+
+
+
+@keyframes ani-your_css_selector_here {
+    0% {
+        --c-0: hsla(266, 1%, 12%, 1);
+        --x-0: 85%;
+        --y-0: 80%;
+        --s-start-0: 9%;
+        --s-end-0: 55%;
+        --c-1: hsla(335, 2%, 22%, 1);
+        --x-1: 60%;
+        --y-1: 24%;
+        --s-start-1: 5%;
+        --s-end-1: 72%;
+        --c-2: hsla(53, 0%, 0%, 0.49);
+        --x-2: 13%;
+        --y-2: 82%;
+        --s-start-2: 5%;
+        --s-end-2: 52%;
+        --c-3: hsla(299, 4%, 36%, 1);
+        --x-3: 24%;
+        --y-3: 7%;
+        --s-start-3: 13%;
+        --s-end-3: 68%;
+    }
+
+    100% {
+        --c-0: hsla(266, 0%, 12%, 1);
+        --x-0: 31%;
+        --y-0: 94%;
+        --s-start-0: 9%;
+        --s-end-0: 55%;
+        --c-1: hsla(0, 4%, 19%, 1);
+        --x-1: 2%;
+        --y-1: 25%;
+        --s-start-1: 5%;
+        --s-end-1: 72%;
+        --c-2: hsla(54, 0%, 0%, 0.49);
+        --x-2: 98%;
+        --y-2: 20%;
+        --s-start-2: 5%;
+        --s-end-2: 52%;
+        --c-3: hsla(298, 3%, 41%, 1);
+        --x-3: 95%;
+        --y-3: 92%;
+        --s-start-3: 13%;
+        --s-end-3: 68%;
+    }
+}
+
+@property --c-0 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(266, 1%, 12%, 1)
+}
+
+@property --x-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 85%
+}
+
+@property --y-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 80%
+}
+
+@property --s-start-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 9%
+}
+
+@property --s-end-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 55%
+}
+
+@property --c-1 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(335, 2%, 22%, 1)
+}
+
+@property --x-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 60%
+}
+
+@property --y-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 24%
+}
+
+@property --s-start-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 5%
+}
+
+@property --s-end-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 72%
+}
+
+@property --c-2 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(53, 0%, 0%, 0.49)
+}
+
+@property --x-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 13%
+}
+
+@property --y-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 82%
+}
+
+@property --s-start-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 5%
+}
+
+@property --s-end-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 52%
+}
+
+@property --c-3 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(299, 4%, 36%, 1)
+}
+
+@property --x-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 24%
+}
+
+@property --y-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 7%
+}
+
+@property --s-start-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 13%
+}
+
+@property --s-end-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 68%
+}
+
+main{
+    --c-0: hsla(266, 1%, 12%, 1);
+    --x-0: 85%;
+    --y-0: 80%;
+    --c-1: hsla(335, 2%, 22%, 1);
+    --x-1: 60%;
+    --y-1: 24%;
+    --c-2: hsla(53, 0%, 0%, 0.49);
+    --x-2: 13%;
+    --y-2: 82%;
+    --c-3: hsla(299, 4%, 36%, 1);
+    --x-3: 24%;
+    --y-3: 7%;
+    background-color: hsla(0, 0%, 0%, 1);
+    background-image: radial-gradient(circle at var(--x-0) var(--y-0), var(--c-0) var(--s-start-0), transparent var(--s-end-0)), radial-gradient(circle at var(--x-1) var(--y-1), var(--c-1) var(--s-start-1), transparent var(--s-end-1)), radial-gradient(circle at var(--x-2) var(--y-2), var(--c-2) var(--s-start-2), transparent var(--s-end-2)), radial-gradient(circle at var(--x-3) var(--y-3), var(--c-3) var(--s-start-3), transparent var(--s-end-3));
+    animation: ani-your_css_selector_here 10s linear infinite alternate;
+    background-blend-mode: normal, normal, normal, normal;
+    will-change: transform, opacity;
+    contain: paint;
+}

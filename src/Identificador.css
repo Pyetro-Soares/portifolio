@@ -1,0 +1,31 @@
+@charset 'UTF-8';
+#cards{
+    width: calc(100dvw - 32dvw);
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-around;
+    gap: 40px;
+}
+.cardInicial{
+    background-color: var(--preto-claro);
+    border: 1px solid var(--preto);
+    width: 40dvw;
+    margin-left: 30px;
+    padding: 5px;
+    display: flex;
+    flex-flow: row ;
+    border-radius: 5px;
+}
+p, h2{
+      color: var(--branco);
+      font-family: 'nunito';
+      margin: 10px;
+}
+h2{
+    color: var(--verde);
+    font-family: 'Inter';
+}
+#CardCardapio img{
+    margin: 5px;
+    width: 23dvw;
+}

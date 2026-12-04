@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 850" width="600" height="850">
+  
+  <rect width="600" height="850" rx="16" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="2" />
+
+  
+  <path d="M 16,0 H 584 A 16,16 0 0 1 600,16 V 170 H 0 V 16 A 16,16 0 0 1 16,0 Z" fill="#8B1E24" />
+  
+  
+  <rect x="220" y="70" width="160" height="24" rx="12" fill="#A82C33" />
+
+  
+  
+  <rect x="45" y="210" width="75" height="75" rx="8" fill="#D3D3D3" />
+  <rect x="140" y="215" width="240" height="18" rx="4" fill="#A9A9A9" />
+  <rect x="140" y="245" width="310" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="140" y="265" width="200" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="495" y="215" width="60" height="20" rx="4" fill="#808080" />
+
+  <line x1="45" y1="305" x2="555" y2="305" stroke="#EAEAEA" stroke-width="2" />
+
+  
+  <rect x="45" y="325" width="75" height="75" rx="8" fill="#D3D3D3" />
+  <rect x="140" y="330" width="210" height="18" rx="4" fill="#A9A9A9" />
+  <rect x="140" y="360" width="290" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="140" y="380" width="230" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="495" y="330" width="60" height="20" rx="4" fill="#808080" />
+
+  <line x1="45" y1="420" x2="555" y2="420" stroke="#EAEAEA" stroke-width="2" />
+
+  
+  <rect x="45" y="440" width="75" height="75" rx="8" fill="#D3D3D3" />
+  <rect x="140" y="445" width="260" height="18" rx="4" fill="#A9A9A9" />
+  <rect x="140" y="475" width="300" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="140" y="495" width="180" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="495" y="445" width="60" height="20" rx="4" fill="#808080" />
+
+  <line x1="45" y1="535" x2="555" y2="535" stroke="#EAEAEA" stroke-width="2" />
+
+  
+  <rect x="45" y="555" width="75" height="75" rx="8" fill="#D3D3D3" />
+  <rect x="140" y="560" width="225" height="18" rx="4" fill="#A9A9A9" />
+  <rect x="140" y="590" width="280" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="140" y="610" width="210" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="495" y="560" width="60" height="20" rx="4" fill="#808080" />
+
+  <line x1="45" y1="650" x2="555" y2="650" stroke="#EAEAEA" stroke-width="2" />
+
+  
+  <rect x="45" y="670" width="75" height="75" rx="8" fill="#D3D3D3" />
+  <rect x="140" y="675" width="250" height="18" rx="4" fill="#A9A9A9" />
+  <rect x="140" y="705" width="315" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="140" y="725" width="190" height="12" rx="4" fill="#DCDCDC" />
+  <rect x="495" y="675" width="60" height="20" rx="4" fill="#808080" />
+
+  
+  <rect x="200" y="795" width="200" height="14" rx="7" fill="#CCCCCC" />
+</svg>

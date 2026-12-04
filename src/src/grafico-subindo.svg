@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <defs>
+    
+    <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(198, 244, 50, 0.35)" />
+      <stop offset="100%" stop-color="rgba(198, 244, 50, 0.0)" />
+    </linearGradient>
+    
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  
+  <path d="M98 148 L142 148 L148 175 L92 175 Z" fill="#181A20" />
+  <rect x="75" y="173" width="90" height="7" rx="3.5" fill="#252832" />
+
+  
+  <rect x="25" y="20" width="190" height="130" rx="12" fill="#1E2028" stroke="#2E323E" stroke-width="2" />
+  
+  
+  <rect x="35" y="30" width="170" height="102" rx="6" fill="#0F1115" />
+
+  
+  <circle cx="120" cy="141" r="2.5" fill="rgba(198, 244, 50, 1)" />
+
+  
+  <g stroke="#1C2029" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="45" y1="52" x2="195" y2="52" />
+    <line x1="45" y1="78" x2="195" y2="78" />
+    <line x1="45" y1="104" x2="195" y2="104" />
+  </g>
+
+  
+  <polygon points="50,115 85,95 115,102 150,65 182,48 182,120 50,120" fill="url(#chartGradient)" />
+
+  
+  <polyline points="50,115 85,95 115,102 150,65 182,48" fill="none" stroke="rgba(198, 244, 50, 1)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" />
+
+  
+  <polyline points="171,46 183,47 180,59" fill="none" stroke="rgba(198, 244, 50, 1)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" />
+
+  
+  <circle cx="50" cy="115" r="3" fill="#0F1115" stroke="rgba(198, 244, 50, 1)" stroke-width="2" />
+  <circle cx="85" cy="95" r="3" fill="#0F1115" stroke="rgba(198, 244, 50, 1)" stroke-width="2" />
+  <circle cx="115" cy="102" r="3" fill="#0F1115" stroke="rgba(198, 244, 50, 1)" stroke-width="2" />
+  <circle cx="150" cy="65" r="3.5" fill="rgba(198, 244, 50, 1)" />
+</svg>
